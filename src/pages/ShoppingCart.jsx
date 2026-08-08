@@ -29,12 +29,16 @@ function ShoppingCart() {
   }
 
   function handleCheckout() {
-    setCartItems([]);
-    setCartNo(0);
-    setAlert(true);
-    setTimeout(() => {
-      setAlert(false);
-    }, 4000);
+    if(cartItems != [] & cartNo != 0){
+       
+        setCartItems([]);
+        setCartNo(0);
+        setAlert(true);
+        setTimeout(() => {
+          setAlert(false);
+        }, 4000);
+    }
+    return;
    
   }
 
@@ -148,15 +152,23 @@ function ShoppingCart() {
               >
                 Proceed to checkout
               </button>
-              { (
-                <div
-                  role="alert"
-                  className={`alert alert-success  fixed top-20  transition-all duration-800 ease-out
-                     ${alert ? "translate-x-50 opacity-100" : "translate-x-100 opacity-0"}`}
-                >
-                  <span>Your purchase has been confirmed!</span>
-                </div>
-              )}
+              <div
+  role="alert"
+  className={`
+    alert alert-success 
+    fixed top-5 left-1/2 z-50
+    w-[calc(100%-2rem)] max-w-md
+    -translate-x-1/2
+    transition-all duration-500 ease-out
+    ${
+      alert
+        ? "translate-y-0 opacity-100"
+        : "-translate-y-20 opacity-0 pointer-events-none"
+    }
+  `}
+>
+  <span>Your purchase has been confirmed!</span>
+</div>
             </div>
           </div>
         </div>
