@@ -14,7 +14,7 @@ function HomeBody() {
             "url()",
         }}
       >
-        <video src="https://www.pexels.com/download/video/10620150/" className="min-w-full min-h-full" loop autoPlay></video>
+        <video src="https://www.pexels.com/download/video/10620150/" className="min-w-full min-h-full" loop autoPlay muted playsInline></video>
         {/* subtle gradient so the badge/text always read on any image */}
         {/* <div className="absolute inset-0 opacity-0 hover:opacity-100 bg-black/2  to-transparent rounded-2xl backdrop-blur-[1px] min-w-full flex justify-center align-bottom" > <h1>Explore</h1></div> */}
 <div
