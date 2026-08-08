@@ -1,75 +1,163 @@
 [
   {
     "id": 1,
-    "img": "https://blanckaeg.com/cdn/shop/files/DSC00170.jpg?v=1773619661&width=1800",
-    "title": "graffiti tee burgandy",
+    "img": "https://blanckaeg.com/cdn/shop/files/polo_contrast_burgandy_3.png?v=1786004040&width=1800",
+    "title": "Contrast Polo - Burgandy",
     "price": "890",
     "describtion": "The graffiti wraps around. An oversized burgundy tee with a Blancka chest logo and all-over cream graffiti graphics that flow from front to back ? bold, raw and impossible to miss.",
     "category":"Men"
 
   },
-  {
+    {
     "id": 2,
-    "img": "https://blanckaeg.com/cdn/shop/files/DSC00510.jpg?v=1773368113&width=1800",
-    "title": "Blue Denim",
-    "price": "1100",
-    "describtion": "The jean that hits different. Baggy fit, washed blue denim with a lived-in feel ? made for the streets, built to last.",
+    "img": "https://blanckaeg.com/cdn/shop/files/striped_shirt_blue_6.png?v=1786003137&width=1800",
+    "title": "Striped Shirt - Blue",
+    "price": "650",
+    "describtion": "Summer staple, signature feel. The Blancka Seersucker Striped Shirt features a relaxed boxy fit and lightweight breathable seersucker ? finished with our signature cursive embroidery on the front pocket and bold back print for an unmistakable Blancka look.",
     "category":"Men"
   },
   {
     "id": 3,
-    "img": "https://blanckaeg.com/cdn/shop/files/DSC05008.jpg?v=1778415693&width=1800",
-    "title": "knitted striped white",
-    "price": "650",
-    "describtion": "Effortless summer staple. The Blancka Knitted Striped Tee features a relaxed boxy fit and breathable lightweight knit ? finished with bold contrast stripes for a clean retro feel.",
-    "category":"Women"
+    "img": "https://blanckaeg.com/cdn/shop/files/Ringer_brown_6.png?v=1786003745&width=1800",
+    "title": "Ringer Tee - White",
+    "price": "1100",
+    "describtion": "The jean that hits different. Baggy fit, washed blue denim with a lived-in feel ? made for the streets, built to last.",
+    "category":"Men"
   },
+
+
   {
     "id": 4,
-    "img": "https://blanckaeg.com/cdn/shop/files/DSC05096.jpg?v=1778425318&width=1800",
-    "title": "striped shirt blue",
-    "price": "650",
-    "describtion": "Summer staple, signature feel. The Blancka Seersucker Striped Shirt features a relaxed boxy fit and lightweight breathable seersucker ? finished with our signature cursive embroidery on the front pocket and bold back print for an unmistakable Blancka look.",
-    "category":"Women"
+    "img": "https://blanckaeg.com/cdn/shop/files/black_linen_pants_3.png?v=1786003574&width=1800",
+    "title": "Linen Wide-Leg Pants - Black",
+    "price": "800",
+    "describtion": "Built for all-day comfort. The Blancka Sweatpant features a relaxed wide-leg fit and soft heavyweight fleece ? finished with a signature embroidered logo.",
+    "category":"Men"
   },
   {
     "id": 5,
-    "img": "https://blanckaeg.com/cdn/shop/files/DSC05165.jpg?v=1778419067&width=1800",
-    "title": "box fit sweatpants black",
+     "img": "https://blanckaeg.com/cdn/shop/files/22.jpg?v=1786010926&width=1800",
+    "title": "Balloon Fit Denim — Blue",
+  
     "price": "800",
     "describtion": "Built for all-day comfort. The Blancka Sweatpant features a relaxed wide-leg fit and soft heavyweight fleece ? finished with a signature embroidered logo.",
-    "category":"Unisex"
+    "category":"Men"
   },
+
   {
     "id": 6,
-    "img": "https://blanckaeg.com/cdn/shop/files/DSC00727.jpg?v=1773374324&width=1800",
-    "title": "box fit sweatpants gray",
-    "price": "800",
-    "describtion": "Built for all-day comfort. The Blancka Sweatpant features a relaxed wide-leg fit and soft heavyweight fleece ? finished with a signature embroidered logo.",
-    "category":"Unisex"
+    "img": "https://blanckaeg.com/cdn/shop/files/5_34a7c607-2865-4323-955b-ebe13843c32b.jpg?v=1786010113&width=1800",
+    "title": "knitted polo - black",
+    "price": "450",
+    "describtion": "The one everyone keeps coming back to. The BLK Polo is cut relaxed in a textured waffle fabric ? clean collar, tonal embroidery, and a fit that works everywhere.",
+    "category":"Men"
   },
+
   {
     "id": 7,
-    "img": "https://blanckaeg.com/cdn/shop/files/DSC04640.jpg?v=1778422753&width=1800",
-    "title": "ringer tee brown",
+    "img": "https://blanckaeg.com/cdn/shop/files/60_fc34de62-a8ae-48a1-a959-92c4e962e5cb.jpg?v=1786011649&width=1800",
+    "title": "Sail Tee — White",
     "price": "450",
-    "describtion": "A retro essential. The Blancka Ringer Tee features a clean regular fit and soft mid-weight cotton ? finished with contrast ribbed trims at the collar and sleeves for a timeless sporty look.",
-    "category":"Men"
-  },
+    "describtion": "The one everyone keeps coming back to. The BLK Polo is cut relaxed in a textured waffle fabric ? clean collar, tonal embroidery, and a fit that works everywhere.",
+    "category":"Women"
+  }
+  ,
   {
     "id": 8,
-    "img": "https://blanckaeg.com/cdn/shop/files/DSC05075.jpg?v=1778418173&width=1800",
-    "title": "knitted polo black",
+    "img": "https://blanckaeg.com/cdn/shop/files/Ringer_brown_5.png?v=1786003745&width=1800",
+    "title": "Ringer Tee - Brown",
     "price": "450",
     "describtion": "The one everyone keeps coming back to. The BLK Polo is cut relaxed in a textured waffle fabric ? clean collar, tonal embroidery, and a fit that works everywhere.",
-    "category":"Unisex"
-  },
+    "category":"Women"
+  }
+ 
+  ,
   {
     "id": 9,
-    "img": "https://blanckaeg.com/cdn/shop/files/DSC00381.jpg?v=1773419139&width=1800",
-    "title": "biscuit collar tee navy",
+    "img": "https://blanckaeg.com/cdn/shop/files/biscuit_polo_burgandy_1.png?v=1786005756&width=1800",
+    "title": "Polo Tee - Burgandy",
     "price": "450",
     "describtion": "The one everyone keeps coming back to. The BLK Polo is cut relaxed in a textured waffle fabric ? clean collar, tonal embroidery, and a fit that works everywhere.",
-    "category":"Men"
+    "category":"Women"
+  }
+  
+   ,
+  {
+    "id": 10,
+    "img": "https://blanckaeg.com/cdn/shop/files/DSC00501.jpg?v=1774342976&width=1080",
+    "title": "Double Sleeve Graffiti Tee - White",
+    "price": "450",
+    "describtion": "The one everyone keeps coming back to. The BLK Polo is cut relaxed in a textured waffle fabric ? clean collar, tonal embroidery, and a fit that works everywhere.",
+    "category":"Women"
+  }
+   ,
+  {
+    "id": 11,
+    "img": "https://blanckaeg.com/cdn/shop/files/DSC00582.jpg?v=1774342770&width=1800",
+    "title": "Double Sleeve Graffiti Tee - Black",
+    "price": "450",
+    "describtion": "The one everyone keeps coming back to. The BLK Polo is cut relaxed in a textured waffle fabric ? clean collar, tonal embroidery, and a fit that works everywhere.",
+    "category":"Women"
+  }
+   ,
+  {
+    "id": 12,
+    "img": "https://blanckaeg.com/cdn/shop/files/DSC00468.jpg?v=1774340024&width=1800",
+    "title": "Long Sleeve Oversized Tee",
+    "price": "450",
+    "describtion": "The one everyone keeps coming back to. The BLK Polo is cut relaxed in a textured waffle fabric ? clean collar, tonal embroidery, and a fit that works everywhere.",
+    "category":"Women"
+  }
+   ,
+  {
+    "id": 13,
+    "img": "https://blanckaeg.com/cdn/shop/files/DSC09886.jpg?v=1776862207&width=1800",
+    "title": "Beyond Junior Tee -  Burgandy",
+    "price": "450",
+    "describtion": "The one everyone keeps coming back to. The BLK Polo is cut relaxed in a textured waffle fabric ? clean collar, tonal embroidery, and a fit that works everywhere.",
+    "category":"Juniors"
+  }
+   ,
+  {
+    "id": 14,
+    "img": "https://blanckaeg.com/cdn/shop/files/DSC00063.jpg?v=1776862318&width=1800",
+    "title": "Graffiti Junior Tee -  Black",
+    "price": "450",
+    "describtion": "The one everyone keeps coming back to. The BLK Polo is cut relaxed in a textured waffle fabric ? clean collar, tonal embroidery, and a fit that works everywhere.",
+    "category":"Juniors"
+  },
+  {
+    "id": 15,
+    "img": "https://blanckaeg.com/cdn/shop/files/DSC00002.jpg?v=1776861665&width=1800",
+    "title": "Legacy Junior Tee -  Shaneh",
+    "price": "450",
+    "describtion": "The one everyone keeps coming back to. The BLK Polo is cut relaxed in a textured waffle fabric ? clean collar, tonal embroidery, and a fit that works everywhere.",
+    "category":"Juniors"
+  }
+  ,
+  {
+    "id": 16,
+    "img": "https://blanckaeg.com/cdn/shop/files/DSC00042_e3a1c901-ac4a-4b57-9b29-1b846a968d80.jpg?v=1776862003&width=1080",
+    "title": "Beyond Junior Tee -  Burgandy",
+    "price": "450",
+    "describtion": "The one everyone keeps coming back to. The BLK Polo is cut relaxed in a textured waffle fabric ? clean collar, tonal embroidery, and a fit that works everywhere.",
+    "category":"Juniors"
+  }
+     ,
+  {
+    "id": 17,
+    "img": "https://blanckaeg.com/cdn/shop/files/DSC09975_82e3c680-8707-459d-85fa-5d60b4c8d9d3.jpg?v=1776862493&width=1800",
+    "title": "Graffiti Junior Tee -  Black",
+    "price": "450",
+    "describtion": "The one everyone keeps coming back to. The BLK Polo is cut relaxed in a textured waffle fabric ? clean collar, tonal embroidery, and a fit that works everywhere.",
+    "category":"Juniors"
+  },
+    {
+    "id": 18,
+    "img": "https://blanckaeg.com/cdn/shop/files/DSC00094.jpg?v=1776862582&width=1800",
+    "title": "Zigzag Junior Tee -  Brown",
+    "price": "450",
+    "describtion": "The one everyone keeps coming back to. The BLK Polo is cut relaxed in a textured waffle fabric ? clean collar, tonal embroidery, and a fit that works everywhere.",
+    "category":"Juniors"
   }
 ]

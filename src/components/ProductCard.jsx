@@ -6,7 +6,7 @@ function ProductCard({ id, img, title, price }) {
    <div className="card bg-base-100 w-96 shadow-sm  ">
   <figure>
     <img
-    className="object-cover h-90 w-full"
+    className="object-contain h-90 w-full"
       src={img}
       alt="Shoes" />
   </figure>
