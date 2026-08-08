@@ -1,4 +1,3 @@
-import profile from "../assets/circle-user-solid.png";
 import search from "../assets/magnifying-glass-solid.png";
 import cart from "../assets/cart-shopping-solid.png";
 
@@ -23,7 +22,7 @@ function NavBar() {
 
   return (
     <>
-      <div className="navbar bg-base-100 shadow-sm fixed top-0 z-50 w-full bg-white">
+      <div className="navbar bg-white shadow-sm fixed top-0 z-50 w-full h-16 ">
         {/* LEFT - MENU */}
         <div className="navbar-start">
           <div className="dropdown">
