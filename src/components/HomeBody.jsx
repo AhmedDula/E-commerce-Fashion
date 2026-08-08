@@ -74,15 +74,15 @@ function HomeBody() {
 
         <div className="flex flex-wrap justify-center gap-6 sm:gap-8 w-full ">
           <ProductCard
-            id={1}
-            img="https://blanckaeg.com/cdn/shop/files/DSC00475.jpg?v=1773367810&width=1800"
-            title="Jeans Washed"
+            id={2}
+            img="https://blanckaeg.com/cdn/shop/files/striped_shirt_blue_6.png?v=1786003137&width=1800"
+            title="Striped Shirt - Blue"
             price="750"
           />
 
           <ProductCard
-            id={2}
-            img="https://blanckaeg.com/cdn/shop/files/DSC00510.jpg?v=1773368113&width=1800"
+            id={7}
+            img="https://blanckaeg.com/cdn/shop/files/60_fc34de62-a8ae-48a1-a959-92c4e962e5cb.jpg?v=1786011649&width=1800"
             title="Blue Denim"
             price="1100"
           />
