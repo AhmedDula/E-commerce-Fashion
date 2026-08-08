@@ -11,7 +11,7 @@ import ShoppingCart from "./pages/ShoppingCart";
 
 import Login from "./pages/Login";
 import ProtectedRoute from "./components/ProtectedRoute";
-import Signup from "./pages/SignUp";
+import Signup from "./pages/Signup";
 import { Footer } from "./pages/Footer";
 
 function App() {
