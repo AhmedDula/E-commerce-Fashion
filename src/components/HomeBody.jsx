@@ -11,10 +11,10 @@ function HomeBody() {
         className="mx-auto w-[90%] group max-w-300 h-70 sm:h-[380px] md:h-[480px] lg:h-[600px] bg-cover bg-center bg-no-repeat relative rounded-2xl shadow-lg overflow-hidden"
         style={{
           backgroundImage:
-            "url()",
+            "url('')",
         }}
       >
-        <video src="https://www.pexels.com/download/video/10620150/" className="min-w-full min-h-full" loop autoPlay muted playsInline></video>
+        <img src="https://blanckaeg.com/cdn/shop/files/DSC01118.jpg?v=1784808545&width=1920" className="w-full h-full object-[0%_20%] object-cover" loop autoPlay muted playsInline></img>
         {/* subtle gradient so the badge/text always read on any image */}
         {/* <div className="absolute inset-0 opacity-0 hover:opacity-100 bg-black/2  to-transparent rounded-2xl backdrop-blur-[1px] min-w-full flex justify-center align-bottom" > <h1>Explore</h1></div> */}
 <div
